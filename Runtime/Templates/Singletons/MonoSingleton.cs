@@ -2,6 +2,7 @@
 // Author : Kieran Bishop
 
 using UnityEngine;
+
 namespace Carethyl.Utils.Singletons
 {
     /// <summary>
