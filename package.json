@@ -1,8 +1,8 @@
 {
     "name": "com.carethyl.utils",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "displayName": "Carethyl Utils",
-    "description": "Variouis utility classes and scripts to assist in game development.",
+    "description": "Various classes and tools to assist game development.",
     "unity": "6.3",
     "dependencies": {},
     "author": {

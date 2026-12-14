@@ -1,0 +1,16 @@
+{
+    "name": "Carethyl.Utils.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:6934ee22a315c14448b341818fc31c11"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
