@@ -60,30 +60,33 @@ namespace Carethyl.Utils
                 "02 Prefabs",
                 "02 Prefabs/UI",
                 // Folder is move and renamed to "03 Scenes" later
-                "04 Materials",
-                "04 Materials/UI",
-                "05 Audio",
-                "06 Data",
-                "07 Settings"
+                "04 Textures",
+                "05 Materials",
+                "05 Materials/UI",
+                "06 Meshes",
+                "07 Audio",
+                "08 Data",
+                "09 Shaders",
+                "10 Settings"
             );
             Folders.Create("Resources");
             Refresh();
 
             // Move existing directories
             Folders.Move("_Project", "Scenes");
-            Folders.Move("_Project/07 Settings", "Settings");
+            Folders.Move("_Project/10 Settings", "Settings");
             Refresh();
 
             // Create new directories based on moved directories
             Folders.Rename("_Project/Scenes", "03 Scenes");
-            Folders.Rename("_Project/07 Settings/Settings", "Rendering");
+            Folders.Rename("_Project/10 Settings/Settings", "Rendering");
 
             // Delete unused directories
             Folders.Delete("TutorialInfo");
             Refresh();
             
             // Move input actions to settings
-            MoveAsset("Assets/InputSystem_Actions.inputactions", "Assets/_Project/07 Settings/InputSystem_Actions.inputactions");
+            MoveAsset("Assets/InputSystem_Actions.inputactions", "Assets/_Project/10 Settings/InputSystem_Actions.inputactions");
 
             // Delete Readme.asset
             DeleteAsset("Assets/Readme.asset");

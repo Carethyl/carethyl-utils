@@ -1,6 +1,6 @@
 {
     "name": "com.carethyl.utils",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "displayName": "Carethyl Utils",
     "description": "Various classes and tools to assist game development.",
     "unity": "6.3",
