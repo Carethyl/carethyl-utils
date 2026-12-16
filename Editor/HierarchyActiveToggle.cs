@@ -1,5 +1,5 @@
 // Description : Adds a toggle in the inspector for each game object that controls the objects "active state"
-// Author : Kieran Bishop
+// Author : Carethyl
 
 #if UNITY_EDITOR
 

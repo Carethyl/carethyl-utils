@@ -1,5 +1,5 @@
 // Description : Contains data structures for implementing new commands.
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using System;
 

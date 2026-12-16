@@ -1,5 +1,5 @@
 // Description : Templated singleton class.
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using System;
 using UnityEngine;

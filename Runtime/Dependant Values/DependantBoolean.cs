@@ -1,5 +1,5 @@
 // Description : Allows multiple IDs to affect a single boolean.
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using System;
 using System.Collections.Generic;

@@ -1,5 +1,5 @@
 // Description : Templated singleton class that derives from MonoBehaviour.
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using UnityEngine;
 

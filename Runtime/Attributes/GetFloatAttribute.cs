@@ -1,5 +1,5 @@
 // Description : Definition of custom attribute for use with 'GetFloatDrawer'.
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using System;
 using UnityEngine;

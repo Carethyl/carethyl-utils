@@ -1,5 +1,5 @@
 // Description : Generic state machine
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using System.Collections.Generic;
 using System;

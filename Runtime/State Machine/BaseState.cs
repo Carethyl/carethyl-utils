@@ -1,5 +1,5 @@
 // Description : Abstract class for Base state
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using System;
 

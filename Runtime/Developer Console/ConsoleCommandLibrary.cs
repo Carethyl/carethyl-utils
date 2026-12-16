@@ -1,5 +1,5 @@
 // Description : Contains a list of dev console commands. Code is placed here to avoid cluttering DeveloperConsoleController.
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using UnityEngine;
 

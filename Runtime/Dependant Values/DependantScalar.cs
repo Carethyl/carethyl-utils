@@ -1,5 +1,5 @@
 // Description : Allows multiple scalars to affect a single base value.
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using System;
 using System.Collections.Generic;

@@ -1,5 +1,5 @@
 // Description : Custom property drawer to get the float values of a target object.
-// Author : Kieran Bishop
+// Author : Carethyl
 
 #if UNITY_EDITOR
 

@@ -1,5 +1,5 @@
 // Description : Extension methods to do with GameObjects.
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using UnityEngine;
 

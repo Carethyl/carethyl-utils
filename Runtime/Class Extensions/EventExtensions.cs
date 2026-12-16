@@ -1,5 +1,5 @@
 // Description : Extension methods to do with UnityEvents.
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using System.Reflection;
 using UnityEngine.Events;

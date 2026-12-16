@@ -1,5 +1,5 @@
 // Description : Handles UI and processing for developer console and commands. 
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using System;
 using System.Collections.Generic;

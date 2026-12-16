@@ -1,5 +1,5 @@
 // Description : Extension methods to do with Enums.
-// Author : Kieran Bishop
+// Author : Carethyl
 
 using System;
 

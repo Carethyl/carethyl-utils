@@ -1,5 +1,5 @@
 // Description: Project setup script from git-amend - https://www.youtube.com/watch?v=0_ZRHT2faQw
-// Author: Kieran Bishop
+// Author: Carethyl
 
 using System.Collections.Generic;
 using System.IO;
