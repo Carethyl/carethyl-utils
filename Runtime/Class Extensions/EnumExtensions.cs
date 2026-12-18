@@ -42,5 +42,35 @@ namespace Carethyl.Utils
             // Return previous enum option in sequence
             return values[(index - 1 + values.Length) % values.Length];
         }
+
+        /// <summary>
+        /// Create an cached array of an enums types.
+        /// </summary>
+        /// <typeparam name="T">Enum type.</typeparam>
+        static class Cache<T> where T : struct, Enum
+        {
+            public static readonly T[] Values = (T[])Enum.GetValues(typeof(T));
+        }
+
+        /// <summary>
+        /// Get values of enum as an array.
+        /// </summary>
+        /// <typeparam name="T">Enum type.</typeparam>
+        /// <returns>Array of enum values</returns>
+        public static T[] GetValues<T>() where T : struct, Enum => Cache<T>.Values;
+
+        /// <summary>
+        /// Foreach value of an enum, perform the same action.
+        /// </summary>
+        /// <typeparam name="T">Enum type.</typeparam>
+        /// <param name="_action">Action to perform.</param>
+        public static void ForEach<T>(Action<T> _action) where T : struct, Enum
+        {
+            // NRE
+            if (_action == null) return;
+            
+            // Foreach implementation
+            foreach (T value in Cache<T>.Values) _action(value);
+        }
     }
 }
