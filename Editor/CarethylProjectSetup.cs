@@ -1,6 +1,8 @@
 // Description: Project setup script from git-amend - https://www.youtube.com/watch?v=0_ZRHT2faQw
 // Author: Carethyl
 
+#if UNITY_EDITOR
+
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -202,3 +204,5 @@ namespace Carethyl.Utils
         }
     }
 }
+
+#endif
