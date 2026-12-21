@@ -1,6 +1,8 @@
 // Description : Editor script for Optional<>
 // Author : aarthificial - https://www.youtube.com/watch?v=uZmWgQ7cLNI
 
+#if UNITY_EDITOR
+
 using UnityEngine;
 using UnityEditor;
 
@@ -37,3 +39,5 @@ namespace Carethyl.Utils.Editor
         }
     }
 }
+
+#endif

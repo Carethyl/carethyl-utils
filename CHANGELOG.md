@@ -1,3 +1,6 @@
+## [1.0.6] - 22-12-2026
+- Added "if UNITY_EDITOR" to OptionalPropertyDrawer script.
+
 ## [1.0.5] - 22-12-2026
 - Moved project setup script into Editor folder, added "if UNITY_EDITOR" to script.
 
