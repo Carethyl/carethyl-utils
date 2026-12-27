@@ -1,3 +1,6 @@
+## [1.0.7] - 28-12-2026
+- Added NRE check to StateMachine::Start().
+
 ## [1.0.6] - 22-12-2026
 - Added "if UNITY_EDITOR" to OptionalPropertyDrawer script.
 

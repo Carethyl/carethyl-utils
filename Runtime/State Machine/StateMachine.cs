@@ -29,7 +29,10 @@ namespace Carethyl.Utils.StateMachine
 
         void Start()
         {
-            CurrentState.OnStateEnter();
+            if (CurrentState != null)
+            {
+                CurrentState.OnStateEnter();
+            }
         }
 
         void Update()
